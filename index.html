@@ -80,6 +80,7 @@
     table { width: 100%; border-collapse: collapse; font-size: 16px; border-bottom: 2px solid var(--ink); }
     thead { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
     th, td { padding: 6px 0; text-align: right; font-variant-numeric: tabular-nums; }
+    th + th, td { padding-left: 14px; }
     th:first-child { text-align: left; }
     tbody th { font-weight: 400; }
 
@@ -103,11 +104,12 @@
     .others li { break-inside: avoid; padding: 0 0 22px 4px; }
     .others li::marker { font-weight: 600; }
     h3 { font-size: 17px; line-height: 1.5; }
+    h3.part { margin: 32px 0 10px; font-size: 22px; line-height: 1.25; }
     .others .meta { margin: 2px 0 0; }
 
     .skills dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px var(--gap); margin-top: 18px; }
     .skills dd { margin: 0; }
-    .background .columns, .contact p { margin-top: 14px; }
+    .background p, .contact p { margin-top: 14px; }
 
     footer { border-top: 1px solid var(--ink); padding: 18px 0 40px; }
 
@@ -159,7 +161,7 @@
 
     <article class="lead" id="projects">
       <h2>Does an early change in tumour diameter improve the prediction of breast cancer recurrence?</h2>
-      <p class="meta">OncoXAI. Python, lifelines, scikit-learn. <a href="https://github.com/aliakhlaghiii/OncoXAI">Notebook and code</a></p>
+      <p class="meta">OncoXAI. Python, lifelines, scikit-learn. <a href="https://github.com/aliakhlaghiii/OncoXAI">Notebooks and code</a></p>
       <div class="columns">
         <p><b>Method.</b> I compared penalised Cox models on public I-SPY 1 trial data. Model A uses age and receptor status, model B adds the baseline MRI diameter, and model C adds the change measured at the second scan. All three were scored on the same 154 patients with five repeats of five-fold cross-validation.</p>
         <p><b>Result.</b> Adding the early change gave no consistent improvement over clinical features and baseline MRI size. The mean C-index fell from 0.623 to 0.609. <b>Limits.</b> The cohort has 40 recurrence events, and the validation is internal only. Survival differed more clearly by HER2 status, although that comparison is exploratory and unadjusted.</p>
@@ -215,14 +217,21 @@
           <figcaption><b>Figure 1.</b> Recurrence-free survival by HER2 status. Log-rank p = 0.012. The vertical axis starts at 40%. Data: <a href="https://doi.org/10.7937/K9/TCIA.2016.HdHpgJLK">I-SPY 1, TCIA</a>, CC BY 3.0.</figcaption>
         </figure>
         <table>
-          <caption><b>Table 1.</b> Cross-validated performance at day 42. A higher C-index is better; a lower Brier score is better.</caption>
+          <caption><b>Table 1.</b> Cross-validated performance at day 42. A higher C-index is better; a lower Brier score is better. A to C are Cox models.</caption>
           <thead><tr><th scope="col">Model</th><th scope="col">C-index</th><th scope="col">Brier</th></tr></thead>
           <tbody>
             <tr><th scope="row">A. Clinical features</th><td>0.613</td><td>0.1655</td></tr>
-            <tr><th scope="row">B. A + baseline MRI</th><td><b>0.623</b></td><td><b>0.1652</b></td></tr>
+            <tr><th scope="row">B. A + baseline MRI</th><td>0.623</td><td>0.1652</td></tr>
             <tr><th scope="row">C. B + early change</th><td>0.609</td><td>0.1661</td></tr>
+            <tr><th scope="row">D. Prototypes, inputs of B</th><td>0.627</td><td>0.1641</td></tr>
+            <tr><th scope="row">Same risk for everyone</th><td>0.500</td><td>0.1687</td></tr>
           </tbody>
         </table>
+      </div>
+      <h3 class="part">Explaining the predictions</h3>
+      <div class="columns">
+        <p><b>Prototypes.</b> This model describes each patient by similarity to six real patients from the trial, chosen without looking at outcomes. It ranked patients about as well as the Cox model, with a mean C-index of 0.627 against 0.623. Both are only slightly better than giving everyone the same risk.</p>
+        <p><b>Counterfactuals.</b> A genetic algorithm looks for the smallest change that brings a high-risk prediction down to the median. Changing only the tumour diameters was enough for 7 of 39 high-risk patients with Cox and 2 of 39 with prototypes. High predicted risk came mainly from receptor status. This describes the models, not the effect of a treatment. <a href="https://github.com/aliakhlaghiii/OncoXAI/blob/main/OncoXAI_02_Explainability.ipynb">Explainability notebook</a></p>
       </div>
     </article>
 
@@ -374,10 +383,7 @@
 
     <section class="background" id="education">
       <h2>Background</h2>
-      <div class="columns">
-        <p><b>M.Sc. Data Science for Life Sciences.</b> Advanced training at the intersection of data science, machine learning, statistics and life-sciences applications.</p>
-        <p><b>Current development: OncoXAI.</b> Predicting recurrence-free survival from clinical data and repeated MRI measurements. The first notebook compares Cox models. The next stage is explainable AI: prototype-based learning and counterfactual explanations, both planned and not yet built.</p>
-      </div>
+      <p><b>M.Sc. Data Science for Life Sciences.</b> Advanced training at the intersection of data science, machine learning, statistics and life-sciences applications.</p>
     </section>
 
     <section class="contact" id="contact">
