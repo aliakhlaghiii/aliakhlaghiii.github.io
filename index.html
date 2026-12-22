@@ -161,7 +161,7 @@
 
     <article class="lead" id="projects">
       <h2>Does an early change in tumour diameter improve the prediction of breast cancer recurrence?</h2>
-      <p class="meta">OncoXAI. Python, lifelines, scikit-learn. <a href="https://github.com/aliakhlaghiii/OncoXAI">Notebooks and code</a></p>
+      <p class="meta">OncoXAI, in progress. Python, lifelines, scikit-learn. <a href="https://github.com/aliakhlaghiii/OncoXAI">Notebooks and code</a></p>
       <div class="columns">
         <p><b>Method.</b> I compared penalised Cox models on public I-SPY 1 trial data. Model A uses age and receptor status, model B adds the baseline MRI diameter, and model C adds the change measured at the second scan. All three were scored on the same 154 patients with five repeats of five-fold cross-validation.</p>
         <p><b>Result.</b> Adding the early change gave no consistent improvement over clinical features and baseline MRI size. The mean C-index fell from 0.623 to 0.609. <b>Limits.</b> The cohort has 40 recurrence events, and the validation is internal only. Survival differed more clearly by HER2 status, although that comparison is exploratory and unadjusted.</p>
@@ -228,7 +228,7 @@
           </tbody>
         </table>
       </div>
-      <h3 class="part">Explaining the predictions</h3>
+      <h3 class="part">Explaining the predictions: a first version</h3>
       <div class="columns">
         <p><b>Prototypes.</b> This model describes each patient by similarity to six real patients from the trial, chosen without looking at outcomes. It ranked patients about as well as the Cox model, with a mean C-index of 0.627 against 0.623. Both are only slightly better than giving everyone the same risk.</p>
         <p><b>Counterfactuals.</b> A genetic algorithm looks for the smallest change that brings a high-risk prediction down to the median. Changing only the tumour diameters was enough for 7 of 39 high-risk patients with Cox and 2 of 39 with prototypes. High predicted risk came mainly from receptor status. This describes the models, not the effect of a treatment. <a href="https://github.com/aliakhlaghiii/OncoXAI/blob/main/OncoXAI_02_Explainability.ipynb">Explainability notebook</a></p>
@@ -317,7 +317,7 @@
       <div>
         <article>
           <h2>Checking every quote a language model takes from a medicine leaflet</h2>
-          <p class="meta">MedLeaflet RAG. Python, Sentence Transformers, Ollama, PyMuPDF. <a href="https://github.com/aliakhlaghiii/medleaflet_RAG">Code</a></p>
+          <p class="meta">MedLeaflet RAG, in progress. Python, Sentence Transformers, Ollama, PyMuPDF. <a href="https://github.com/aliakhlaghiii/medleaflet_RAG">Code</a></p>
           <p>A prototype that searches a medicine leaflet and checks the quotes a local language model selects. Each quote must appear word for word in the cited passage, or the whole answer is rejected. It currently covers one medicine, and search and answering still run as separate steps.</p>
         </article>
         <article>
