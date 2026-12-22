@@ -1,1489 +1,267 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Liam (Ali) Akhlaghi | Data Scientist, ML Engineer & AI Developer</title>
-
-  <meta
-    name="description"
-    content="Portfolio of Liam (Ali) Akhlaghi, Data Scientist, Machine Learning Engineer and AI Developer based in Amsterdam."
-  >
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-  >
-
+  <title>Liam (Ali) Akhlaghi | Data Scientist, ML Engineer &amp; AI Developer</title>
+  <meta name="description" content="Portfolio of Liam (Ali) Akhlaghi, Data Scientist, Machine Learning Engineer and AI Developer based in Amsterdam.">
+  <link rel="preload" href="fonts/source-serif-4-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
+<body id="home">
+  <a class="skip" href="#projects">Skip to projects</a>
 
-<body>
-
-  <div class="background-grid"></div>
-  <div class="blob blob-one"></div>
-  <div class="blob blob-two"></div>
-
-  <!-- NAVIGATION -->
-  <header class="header">
-    <nav class="navbar container">
-
-      <a href="#home" class="logo">
-        LA<span>.</span>
-      </a>
-
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-
-      <div class="nav-actions">
-
-        <button
-          class="theme-toggle"
-          id="themeToggle"
-          aria-label="Toggle theme"
-        >
-          <i class="fa-solid fa-sun"></i>
-        </button>
-
-        <button
-          class="menu-toggle"
-          id="menuToggle"
-          aria-label="Open navigation"
-        >
-          <i class="fa-solid fa-bars"></i>
-        </button>
-
-      </div>
-
+  <header class="site-header">
+    <a class="name" href="#home">Liam (Ali) Akhlaghi</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Background</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/aliakhlaghiii">GitHub</a>
     </nav>
   </header>
 
-
   <main>
-
-    <!-- HERO -->
-    <section class="hero section" id="home">
-
-      <div class="container hero-grid">
-
-        <div class="hero-content reveal">
-
-          <div class="status-badge">
-            <span class="status-dot"></span>
-            Open to Data, ML & AI opportunities
-          </div>
-
-          <!-- SMALL PROFILE PHOTO -->
-          <div class="intro-row">
-
-            <div class="profile-photo-wrapper">
-              <img
-                src="./profile.jpg"
-                alt="Liam (Ali) Akhlaghi"
-                class="profile-photo"
-              >
-            </div>
-
-            <p class="eyebrow">HELLO, I'M</p>
-
-          </div>
-
-          <h1>
-            Liam (Ali) <span class="gradient-text">Akhlaghi</span>
-          </h1>
-
-          <h2>
-            Data Scientist
-            <span>•</span>
-            Machine Learning Engineer
-            <span>•</span>
-            AI Developer
-          </h2>
-
-          <p class="hero-description">
-            I work on machine learning and AI for healthcare and industry,
-            including survival models, vision-language models, document
-            search with language models, and SQL analytics.
-          </p>
-
-          <div class="hero-buttons">
-
-            <a href="#projects" class="btn btn-primary">
-              Explore My Work
-              <i class="fa-solid fa-arrow-down"></i>
-            </a>
-
-            <a
-              href="https://github.com/aliakhlaghiii"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              <i class="fa-brands fa-github"></i>
-              GitHub
-            </a>
-
-          </div>
-
-          <div class="hero-socials">
-
-            <a
-              href="https://github.com/aliakhlaghiii"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-            >
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/akhlaghiali"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-
-            <a
-              href="mailto:akhlaghiliam@gmail.com"
-              aria-label="Email"
-            >
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <!-- TERMINAL -->
-        <div class="hero-visual reveal">
-
-          <div class="terminal">
-
-            <div class="terminal-header">
-
-              <div class="terminal-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-
-              <span>liam@portfolio:~</span>
-
-            </div>
-
-            <div class="terminal-body">
-
-              <p>
-                <span class="terminal-green">$</span>
-                whoami
-              </p>
-
-              <p class="terminal-output">
-                Liam (Ali) Akhlaghi
-              </p>
-
-              <p>
-                <span class="terminal-green">$</span>
-                cat profile.json
-              </p>
-
-              <div class="terminal-json">
-                {<br>
-                &nbsp;&nbsp;<span>"role"</span>:
-                "Data Scientist / ML Engineer / AI Developer",<br>
-
-                &nbsp;&nbsp;<span>"location"</span>:
-                "Amsterdam, NL",<br>
-
-                &nbsp;&nbsp;<span>"education"</span>:
-                "M.Sc. Data Science for Life Sciences",<br>
-
-                &nbsp;&nbsp;<span>"focus"</span>:
-                ["ML", "AI", "Analytics", "MLOps"],<br>
-
-                &nbsp;&nbsp;<span>"languages"</span>:
-                ["Python", "SQL", "R"]<br>
-                }
-              </div>
-
-              <p class="terminal-last">
-                <span class="terminal-green">$</span>
-                <span id="typedText"></span>
-                <span class="cursor">|</span>
-              </p>
-
-            </div>
-
-          </div>
-
-        </div>
-
+    <section class="intro" id="about">
+      <div>
+        <h1>Liam (Ali) Akhlaghi</h1>
+        <p class="role">Data scientist, machine learning engineer and AI developer in Amsterdam</p>
+        <p class="abstract"><b>Abstract.</b> I work on machine learning and AI for healthcare and industry, including survival models, vision-language models, document search with language models, and SQL analytics. I hold an M.Sc. in Data Science for Life Sciences and have a background in computer engineering. Each project below states what I built, what I found and where the limits are.</p>
       </div>
-
-      <a href="#about" class="scroll-indicator">
-        <span>Scroll</span>
-        <i class="fa-solid fa-chevron-down"></i>
-      </a>
-
+      <img src="profile.jpg" alt="Portrait of Liam (Ali) Akhlaghi" width="600" height="600">
     </section>
 
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-          <p class="section-label">01 — ABOUT</p>
-
-          <h2>
-            Turning data into
-            <span>decisions.</span>
-          </h2>
-        </div>
-
-        <div class="about-grid">
-
-          <div class="about-text reveal">
-
-            <p>
-              I'm a Data Scientist, Machine Learning Engineer and AI Developer based in Amsterdam, with an M.Sc. in Data Science for Life Sciences and a background in Computer Engineering.
-            </p>
-
-            <p>
-              My work spans machine learning, generative AI, retrieval-augmented generation (RAG), survival analysis, statistical modelling and data engineering, with applications across industrial and healthcare domains.
-            </p>
-
-            <p>
-              I focus on building reliable, reproducible and practical AI solutions, from data preparation and model development to evaluation and application deployment.
-            </p>
-
-          </div>
-
-
-          <div class="about-cards reveal">
-
-            <div class="mini-card">
-              <i class="fa-solid fa-location-dot"></i>
-
-              <div>
-                <span>Based in</span>
-                <strong>Amsterdam, Netherlands</strong>
-              </div>
-            </div>
-
-            <div class="mini-card">
-              <i class="fa-solid fa-graduation-cap"></i>
-
-              <div>
-                <span>Education</span>
-                <strong>M.Sc. Data Science</strong>
-              </div>
-            </div>
-
-            <div class="mini-card">
-              <i class="fa-solid fa-code"></i>
-
-              <div>
-                <span>Core stack</span>
-                <strong>Python • SQL • R • ML</strong>
-              </div>
-            </div>
-
-            <div class="mini-card">
-              <i class="fa-solid fa-briefcase"></i>
-
-              <div>
-                <span>Interested in</span>
-                <strong>Data • ML • AI</strong>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
+    <article class="lead" id="projects">
+      <h2>Does an early change in tumour diameter improve the prediction of breast cancer recurrence?</h2>
+      <p class="meta">OncoXAI. Python, lifelines, scikit-learn. <a href="https://github.com/aliakhlaghiii/OncoXAI">Notebook and code</a></p>
+      <div class="columns">
+        <p><b>Method.</b> I compared penalised Cox models on public I-SPY 1 trial data. Model A uses age and receptor status, model B adds the baseline MRI diameter, and model C adds the change measured at the second scan. All three were scored on the same 154 patients with five repeats of five-fold cross-validation.</p>
+        <p><b>Result.</b> Adding the early change gave no consistent improvement over clinical features and baseline MRI size. The mean C-index fell from 0.623 to 0.609. <b>Limits.</b> The cohort has 40 recurrence events, and the validation is internal only. Survival differed more clearly by HER2 status, although that comparison is exploratory and unadjusted.</p>
       </div>
+      <div class="evidence">
+        <figure>
+        <svg class="wide" viewBox="0 0 640 330" role="img" aria-label="Survival curves over five years. Three-year recurrence-free survival was 83.5% for HER2-negative and 64.9% for HER2-positive patients.">
+          <path class="axis" d="M42 286H528"/>
+          <text class="t" x="35" y="290" text-anchor="end">40%</text>
+          <path class="grid" d="M42 195.3H528"/>
+          <text class="t" x="35" y="199.3" text-anchor="end">60%</text>
+          <path class="grid" d="M42 104.7H528"/>
+          <text class="t" x="35" y="108.7" text-anchor="end">80%</text>
+          <path class="grid" d="M42 14H528"/>
+          <text class="t" x="35" y="18" text-anchor="end">100%</text>
+          <text class="t" x="42" y="304" text-anchor="middle">0</text>
+          <text class="t" x="139.2" y="304" text-anchor="middle">1</text>
+          <text class="t" x="236.4" y="304" text-anchor="middle">2</text>
+          <text class="t" x="333.6" y="304" text-anchor="middle">3</text>
+          <text class="t" x="430.8" y="304" text-anchor="middle">4</text>
+          <text class="t" x="528" y="304" text-anchor="middle">5</text>
+          <text class="t" x="285" y="324" text-anchor="middle">Years from treatment start</text>
+          <path class="line" d="M42 14H89.2V21.7H98.3V24.9H113.2V29H121.3V32.1H122.3V35.8H136.4V40.3H138.4V44.8H139.4V48.9H149.4V52.1H176.5V56.2H212.7V60.7H220.8V64.8H231.7V68.9H239.8V72.5H240.8V76.1H281V80.6H285V84.3H318.1V87H336.2V90.2H360.3V93.8H361.3V97H448.7V101H449.7V104.7H454.7V108.3H455.7V111.9H528V111.9"/>
+          <path class="line dashed" d="M42 14H92.3V19H93.2V24.4H99.3V29.9H100.2V35.8H119.3V41.2H120.3V45.7H142.4V57.5H143.4V68.9H168.6V74.7H169.5V80.2H172.5V86.1H173.5V91.5H179.5V97.9H180.6V102.9H209.7V109.2H210.7V114.6H233.8V120.5H234.7V126H253.9V131.9H254.9V137.3H263.9V143.2H264.9V148.6H272V155H272.9V160.4H331.2V166.3H332.2V171.8H347.2V178.6H348.3V184.5H487.9V198.5H488.8V211.7H528V211.7"/>
+          <text class="l" x="536" y="109.9" text-anchor="start">HER2 negative</text>
+          <text class="t" x="536" y="126.9" text-anchor="start">n = 118</text>
+          <text class="l" x="536" y="209.7" text-anchor="start">HER2 positive</text>
+          <text class="t" x="536" y="226.7" text-anchor="start">n = 41</text>
+        </svg>
+        <svg class="narrow" viewBox="0 0 360 290" role="img" aria-label="Survival curves over five years. Three-year recurrence-free survival was 83.5% for HER2-negative and 64.9% for HER2-positive patients.">
+          <path class="axis" d="M42 246H260"/>
+          <text class="t" x="35" y="250" text-anchor="end">40%</text>
+          <path class="grid" d="M42 168.7H260"/>
+          <text class="t" x="35" y="172.7" text-anchor="end">60%</text>
+          <path class="grid" d="M42 91.3H260"/>
+          <text class="t" x="35" y="95.3" text-anchor="end">80%</text>
+          <path class="grid" d="M42 14H260"/>
+          <text class="t" x="35" y="18" text-anchor="end">100%</text>
+          <text class="t" x="42" y="264" text-anchor="middle">0</text>
+          <text class="t" x="85.6" y="264" text-anchor="middle">1</text>
+          <text class="t" x="129.2" y="264" text-anchor="middle">2</text>
+          <text class="t" x="172.8" y="264" text-anchor="middle">3</text>
+          <text class="t" x="216.4" y="264" text-anchor="middle">4</text>
+          <text class="t" x="260" y="264" text-anchor="middle">5</text>
+          <text class="t" x="151" y="284" text-anchor="middle">Years from treatment start</text>
+          <path class="line" d="M42 14H63.2V20.6H67.2V23.3H74V26.8H77.6V29.5H78V32.6H84.3V36.4H85.3V40.3H85.7V43.8H90.2V46.5H102.3V50H118.6V53.8H122.2V57.3H127.1V60.8H130.7V63.9H131.2V67H149.2V70.8H151V73.9H165.9V76.3H174V79H184.8V82.1H185.2V84.8H224.4V88.2H224.9V91.3H227.1V94.4H227.6V97.5H260V97.5"/>
+          <path class="line dashed" d="M42 14H64.5V18.3H65V22.9H67.7V27.5H68.1V32.6H76.7V37.2H77.1V41.1H87V51.1H87.5V60.8H98.8V65.8H99.2V70.5H100.6V75.5H101V80.1H103.7V85.5H104.2V89.8H117.2V95.2H117.7V99.8H128V104.9H128.5V109.5H137V114.5H137.5V119.2H141.5V124.2H142V128.8H145.2V134.3H145.6V138.9H171.7V143.9H172.2V148.6H178.9V154.4H179.4V159.4H242V171.4H242.4V182.6H260V182.6"/>
+          <text class="l" x="268" y="95.5" text-anchor="start">HER2 negative</text>
+          <text class="t" x="268" y="112.5" text-anchor="start">n = 118</text>
+          <text class="l" x="268" y="180.6" text-anchor="start">HER2 positive</text>
+          <text class="t" x="268" y="197.6" text-anchor="start">n = 41</text>
+        </svg>
+          <figcaption><b>Figure 1.</b> Recurrence-free survival by HER2 status. Log-rank p = 0.012. The vertical axis starts at 40%. Data: <a href="https://doi.org/10.7937/K9/TCIA.2016.HdHpgJLK">I-SPY 1, TCIA</a>, CC BY 3.0.</figcaption>
+        </figure>
+        <table>
+          <caption><b>Table 1.</b> Cross-validated performance at day 42. A higher C-index is better; a lower Brier score is better.</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">C-index</th><th scope="col">Brier</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A. Clinical features</th><td>0.613</td><td>0.1655</td></tr>
+            <tr><th scope="row">B. A + baseline MRI</th><td><b>0.623</b></td><td><b>0.1652</b></td></tr>
+            <tr><th scope="row">C. B + early change</th><td>0.609</td><td>0.1661</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
 
+    <div class="pair">
+      <article>
+        <h2>When do online orders arrive late?</h2>
+        <p class="meta">E-Commerce Performance Analysis SQL. PostgreSQL, Python, GitHub Actions. <a href="https://github.com/aliakhlaghiii/e-commerce-performance-analysis-SQL">Code</a></p>
+        <figure>
+        <svg class="wide" viewBox="0 0 550 260" role="img" aria-label="Monthly share of late deliveries from January 2017 to August 2018. It peaked at 18.96% in March 2018, against 6.77% overall.">
+          <path class="axis" d="M40 232H546"/>
+          <text class="t" x="33" y="236" text-anchor="end">0%</text>
+          <path class="grid" d="M40 128H546"/>
+          <text class="t" x="33" y="132" text-anchor="end">10%</text>
+          <path class="grid" d="M40 24H546"/>
+          <text class="t" x="33" y="28" text-anchor="end">20%</text>
+          <path class="bar" d="M44.8 232V201.6h15.7V232z"><title>Jan 2017: about 3%</title></path>
+          <path class="bar" d="M70.1 232V201.1h15.7V232z"><title>Feb 2017: about 3%</title></path>
+          <path class="bar" d="M95.4 232V184.4h15.7V232z"><title>Mar 2017: about 5%</title></path>
+          <path class="bar" d="M120.7 232V163.4h15.7V232z"><title>Apr 2017: about 7%</title></path>
+          <path class="bar" d="M146 232V200.7h15.7V232z"><title>May 2017: about 3%</title></path>
+          <path class="bar" d="M171.3 232V200.2h15.7V232z"><title>Jun 2017: about 3%</title></path>
+          <path class="bar" d="M196.6 232V203h15.7V232z"><title>Jul 2017: about 3%</title></path>
+          <path class="bar" d="M221.9 232V201.6h15.7V232z"><title>Aug 2017: about 3%</title></path>
+          <path class="bar" d="M247.2 232V186.2h15.7V232z"><title>Sep 2017: about 4%</title></path>
+          <path class="bar" d="M272.5 232V188.5h15.7V232z"><title>Oct 2017: about 4%</title></path>
+          <path class="bar" d="M297.8 232V103.5h15.7V232z"><title>Nov 2017: about 12%</title></path>
+          <path class="bar" d="M323.1 232V155.9h15.7V232z"><title>Dec 2017: about 7%</title></path>
+          <path class="bar" d="M348.4 232V172.2h15.7V232z"><title>Jan 2018: about 6%</title></path>
+          <path class="bar" d="M373.7 232V85.3h15.7V232z"><title>Feb 2018: about 14%</title></path>
+          <path class="bar peak" d="M399 232V34.8h15.7V232z"><title>Mar 2018: 18.96%</title></path>
+          <path class="bar" d="M424.3 232V184.8h15.7V232z"><title>Apr 2018: about 5%</title></path>
+          <path class="bar" d="M449.6 232V163.4h15.7V232z"><title>May 2018: about 7%</title></path>
+          <path class="bar" d="M474.9 232V220.4h15.7V232z"><title>Jun 2018: about 1%</title></path>
+          <path class="bar" d="M500.2 232V197h15.7V232z"><title>Jul 2018: about 3%</title></path>
+          <path class="bar" d="M525.5 232V167h15.7V232z"><title>Aug 2018: about 6%</title></path>
+          <path class="ref" d="M40 161.6H546"/>
+          <text class="l" x="44" y="154.6" text-anchor="start">Overall 6.77%</text>
+          <text class="l" x="406.9" y="26.8" text-anchor="middle">Mar 2018, 18.96%</text>
+          <text class="t" x="40" y="252" text-anchor="start">Jan 2017</text>
+          <text class="t" x="204.5" y="252" text-anchor="middle">Jul</text>
+          <text class="t" x="356.2" y="252" text-anchor="middle">Jan 2018</text>
+          <text class="t" x="508.1" y="252" text-anchor="middle">Jul</text>
+        </svg>
+        <svg class="narrow" viewBox="0 0 360 230" role="img" aria-label="Monthly share of late deliveries from January 2017 to August 2018. It peaked at 18.96% in March 2018, against 6.77% overall.">
+          <path class="axis" d="M40 202H356"/>
+          <text class="t" x="33" y="206" text-anchor="end">0%</text>
+          <path class="grid" d="M40 113H356"/>
+          <text class="t" x="33" y="117" text-anchor="end">10%</text>
+          <path class="grid" d="M40 24H356"/>
+          <text class="t" x="33" y="28" text-anchor="end">20%</text>
+          <path class="bar" d="M43 202V176h9.8V202z"><title>Jan 2017: about 3%</title></path>
+          <path class="bar" d="M58.8 202V175.6h9.8V202z"><title>Feb 2017: about 3%</title></path>
+          <path class="bar" d="M74.6 202V161.2h9.8V202z"><title>Mar 2017: about 5%</title></path>
+          <path class="bar" d="M90.4 202V143.3h9.8V202z"><title>Apr 2017: about 7%</title></path>
+          <path class="bar" d="M106.2 202V175.2h9.8V202z"><title>May 2017: about 3%</title></path>
+          <path class="bar" d="M122 202V174.8h9.8V202z"><title>Jun 2017: about 3%</title></path>
+          <path class="bar" d="M137.8 202V177.2h9.8V202z"><title>Jul 2017: about 3%</title></path>
+          <path class="bar" d="M153.6 202V176h9.8V202z"><title>Aug 2017: about 3%</title></path>
+          <path class="bar" d="M169.4 202V162.8h9.8V202z"><title>Sep 2017: about 4%</title></path>
+          <path class="bar" d="M185.2 202V164.8h9.8V202z"><title>Oct 2017: about 4%</title></path>
+          <path class="bar" d="M201 202V92h9.8V202z"><title>Nov 2017: about 12%</title></path>
+          <path class="bar" d="M216.8 202V136.9h9.8V202z"><title>Dec 2017: about 7%</title></path>
+          <path class="bar" d="M232.6 202V150.8h9.8V202z"><title>Jan 2018: about 6%</title></path>
+          <path class="bar" d="M248.4 202V76.4h9.8V202z"><title>Feb 2018: about 14%</title></path>
+          <path class="bar peak" d="M264.2 202V33.3h9.8V202z"><title>Mar 2018: 18.96%</title></path>
+          <path class="bar" d="M280 202V161.6h9.8V202z"><title>Apr 2018: about 5%</title></path>
+          <path class="bar" d="M295.8 202V143.3h9.8V202z"><title>May 2018: about 7%</title></path>
+          <path class="bar" d="M311.6 202V192h9.8V202z"><title>Jun 2018: about 1%</title></path>
+          <path class="bar" d="M327.4 202V172h9.8V202z"><title>Jul 2018: about 3%</title></path>
+          <path class="bar" d="M343.2 202V146.4h9.8V202z"><title>Aug 2018: about 6%</title></path>
+          <path class="ref" d="M40 141.7H356"/>
+          <text class="l" x="44" y="134.7" text-anchor="start">Overall 6.77%</text>
+          <text class="l" x="269.1" y="25.3" text-anchor="middle">Mar 2018, 18.96%</text>
+          <text class="t" x="40" y="222" text-anchor="start">Jan 2017</text>
+          <text class="t" x="142.7" y="222" text-anchor="middle">Jul</text>
+          <text class="t" x="237.5" y="222" text-anchor="middle">Jan 2018</text>
+          <text class="t" x="332.3" y="222" text-anchor="middle">Jul</text>
+        </svg>
+          <figcaption><b>Figure 2.</b> Share of delivered orders that arrived late, by purchase month.</figcaption>
+        </figure>
+        <p>A PostgreSQL analysis of the Olist e-commerce dataset (99,441 orders), from loading and checking the raw files to sales, repeat purchasing and delivery times. Repeat customers were 3.00% of customers and brought in 5.51% of merchandise sales. The data shows when deliveries were late, but not why.</p>
+      </article>
+      <div>
+        <article>
+          <h2>Checking every quote a language model takes from a medicine leaflet</h2>
+          <p class="meta">MedLeaflet RAG. Python, Sentence Transformers, Ollama, PyMuPDF. <a href="https://github.com/aliakhlaghiii/medleaflet_RAG">Code</a></p>
+          <p>A prototype that searches a medicine leaflet and checks the quotes a local language model selects. Each quote must appear word for word in the cited passage, or the whole answer is rejected. It currently covers one medicine, and search and answering still run as separate steps.</p>
+        </article>
+        <article>
+          <h2>Describing colonoscopy images in one sentence</h2>
+          <p class="meta">Medical Image Captioning. PyTorch, Hugging Face, LoRA, MedCLIP. <a href="https://github.com/aliakhlaghiii/medical-image-captioning">Code</a></p>
+          <p>I used an OpenAI model to turn question-and-answer pairs from Kvasir-VQA-x1 into training captions, then set up LoRA fine-tuning for InstructBLIP and MedGemma. A separate script matches video frames to captions with MedCLIP.</p>
+        </article>
+      </div>
+    </div>
+
+    <section class="others">
+      <h2>Other projects</h2>
+      <ol>
+        <li>
+          <h3>Scalable ML Pipeline</h3>
+          <p>Three versions of a radiomics modelling workflow: a Snakemake pipeline that trains eight models as parallel jobs, a Dask pipeline benchmarked against pandas, and a config-driven training script with a model card. On this small dataset, pandas trained faster than Dask.</p>
+          <p class="meta">Python, Snakemake, Dask, XGBoost, scikit-learn. <a href="https://github.com/aliakhlaghiii/scalable_ML_pipeline">Code</a></p>
+        </li>
+        <li>
+          <h3>PET-CT Survival Analysis</h3>
+          <p>A three-person project with UMCG data on lymphoma patients treated with CAR T-cell therapy. I built the SVM and random forest models that test whether changes between two PET/CT scans add to clinical data. With 30 patients and a test set of six, the results are exploratory and show no reliable advantage.</p>
+          <p class="meta">Python, scikit-learn, radiomics. <a href="https://github.com/aliakhlaghiii/PET-CT-survival-analysis">Code</a></p>
+        </li>
+        <li>
+          <h3>Liver Disease Analysis</h3>
+          <p>Statistical analysis of 583 patient records, with a Shiny dashboard for exploring biomarkers. Seven of eight biomarkers differed between the disease and control groups. The logistic regression model reached an AUC of 0.764, but its 71.3% accuracy only matched the majority-class baseline.</p>
+          <p class="meta">R, Shiny, ggplot2. <a href="https://aliakhlaghiii.github.io/liver-disease-analysis/indian_liver_disease.html">Report</a>, <a href="https://github.com/aliakhlaghiii/liver-disease-analysis">code</a></p>
+        </li>
+        <li>
+          <h3>Industrial Anomaly Detection</h3>
+          <p>Five unsupervised detectors tested on five months of pump sensor data with seven breakdowns. None predicted the 24 hours before a breakdown well (best AUC 0.54, PCA 0.50). The web app therefore serves as an inspection tool: it flags unusual 15-minute windows and shows the sensor readings behind them.</p>
+          <p class="meta">Python, scikit-learn, PCA, Isolation Forest, Streamlit. <a href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/">Live demo</a>, <a href="https://github.com/aliakhlaghiii/industrial-anomaly-detection">code</a></p>
+        </li>
+        <li>
+          <h3>Time Series Preprocessing</h3>
+          <p>Cleaning ECG and pulse (PLETH) signals recorded at 500 Hz. I removed 10% of the values to simulate missing data, then rebuilt the signals with PCHIP interpolation, outlier removal and median filtering. A Dash app shows the original and processed signals side by side.</p>
+          <p class="meta">Python, SciPy, VitalDB, Plotly, Dash. <a href="https://github.com/aliakhlaghiii/time-series-preprocessing">Code</a></p>
+        </li>
+        <li>
+          <h3>Tabular Risk Modeling</h3>
+          <p>How blood pressure, smoking, BMI and age relate to diabetes and stroke in two public health datasets, using logistic regression, chi-square tests and interactive charts. High blood pressure was the strongest predictor of diabetes in the model.</p>
+          <p class="meta">Python, statsmodels, SciPy, Bokeh, Dash. <a href="https://github.com/aliakhlaghiii/tabular-risk-modeling">Code</a></p>
+        </li>
+        <li>
+          <h3>Expression Pattern Analysis</h3>
+          <p>A command-line tool that compares gene expression between liver cancer and normal samples in a public microarray dataset (GSE14520, 357 samples). For each gene it reports summary statistics, the difference between the groups and the samples above a chosen threshold.</p>
+          <p class="meta">Python, command line. <a href="https://github.com/aliakhlaghiii/expression-pattern-analysis">Code</a></p>
+        </li>
+      </ol>
     </section>
 
-
-    <!-- SKILLS -->
-    <section class="section alternate-section" id="skills">
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-
-          <p class="section-label">02 — TOOLBOX</p>
-
-          <h2>
-            Technologies I
-            <span>work with.</span>
-          </h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-code"></i>
-            </div>
-
-            <h3>Programming & Data</h3>
-
-            <div class="skill-tags">
-              <span>Python</span>
-              <span>SQL</span>
-              <span>R</span>
-              <span>PostgreSQL</span>
-              <span>PySpark</span>
-              <span>Pandas</span>
-              <span>NumPy</span>
-            </div>
-
-          </div>
-
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-brain"></i>
-            </div>
-
-            <h3>Machine Learning</h3>
-
-            <div class="skill-tags">
-              <span>Scikit-learn</span>
-              <span>PyTorch</span>
-              <span>TensorFlow / Keras</span>
-              <span>XGBoost</span>
-              <span>Classification</span>
-              <span>Random Forest</span>
-              <span>SVM</span>
-              <span>Anomaly Detection</span>
-              <span>Model Evaluation</span>
-              <span>PCA</span>
-            </div>
-
-          </div>
-
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-            </div>
-
-            <h3>Generative AI</h3>
-
-            <div class="skill-tags">
-              <span>LLMs</span>
-              <span>VLMs</span>
-              <span>Hugging Face</span>
-              <span>LoRA</span>
-              <span>PEFT</span>
-              <span>Prompt Engineering</span>
-              <span>RAG</span>
-              <span>Sentence Transformers</span>
-              <span>Ollama</span>
-            </div>
-
-          </div>
-
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-gears"></i>
-            </div>
-
-            <h3>Data Engineering & MLOps</h3>
-
-            <div class="skill-tags">
-              <span>Delta Lake</span>
-              <span>Snakemake</span>
-              <span>Dask</span>
-              <span>GitHub Actions</span>
-              <span>CI/CD</span>
-            </div>
-
-          </div>
-
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-chart-column"></i>
-            </div>
-
-            <h3>Analytics & Visualization</h3>
-
-            <div class="skill-tags">
-              <span>Power BI</span>
-              <span>Plotly</span>
-              <span>Dash</span>
-              <span>Streamlit</span>
-              <span>R Shiny</span>
-              <span>Data Visualization</span>
-              <span>Statistical Analysis</span>
-              <span>Predictive Analytics</span>
-            </div>
-
-          </div>
-
-
-          <div class="skill-category reveal">
-
-            <div class="skill-icon">
-              <i class="fa-solid fa-heart-pulse"></i>
-            </div>
-
-            <h3>Life Sciences</h3>
-
-            <div class="skill-tags">
-              <span>Healthcare Analytics</span>
-              <span>Medical Imaging</span>
-              <span>Image Analysis</span>
-              <span>Bioinformatics</span>
-              <span>Survival Analysis</span>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
+    <section class="skills" id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Programming and data</dt><dd>Python, SQL, R, PostgreSQL, PySpark, Pandas, NumPy</dd></div>
+        <div><dt>Machine learning</dt><dd>Scikit-learn, PyTorch, TensorFlow / Keras, XGBoost, classification, random forest, SVM, anomaly detection, model evaluation, PCA</dd></div>
+        <div><dt>Generative AI</dt><dd>LLMs, VLMs, Hugging Face, LoRA, PEFT, prompt engineering, RAG, Sentence Transformers, Ollama</dd></div>
+        <div><dt>Data engineering and MLOps</dt><dd>Delta Lake, Snakemake, Dask, GitHub Actions, CI/CD</dd></div>
+        <div><dt>Analytics and visualization</dt><dd>Power BI, Plotly, Dash, Streamlit, R Shiny, statistical analysis, predictive analytics</dd></div>
+        <div><dt>Life sciences</dt><dd>Healthcare analytics, medical imaging, image analysis, bioinformatics, survival analysis</dd></div>
+      </dl>
     </section>
 
-
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-
-          <p class="section-label">03 — PROJECTS</p>
-
-          <h2>
-            Selected
-            <span>work.</span>
-          </h2>
-
-          <p class="section-description">
-            What I built, what I found and where the limits are.
-            Each project links to its code on GitHub.
-          </p>
-
-        </div>
-
-
-        <div class="project-filters reveal">
-
-          <button class="filter-btn active" data-filter="all">
-            All
-          </button>
-
-          <button class="filter-btn" data-filter="analytics">
-            Analytics
-          </button>
-
-          <button class="filter-btn" data-filter="ml">
-            Machine Learning
-          </button>
-
-          <button class="filter-btn" data-filter="ai">
-            AI / LLM
-          </button>
-
-          <button class="filter-btn" data-filter="healthcare">
-            Healthcare
-          </button>
-
-          <button class="filter-btn" data-filter="mlops">
-            MLOps
-          </button>
-
-        </div>
-
-
-        <div class="projects-grid">
-
-          <!-- ONCOXAI -->
-          <article
-            class="project-card featured-project reveal"
-            data-category="ml healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="featured-label">Featured</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/OncoXAI"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="OncoXAI on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              SURVIVAL ANALYSIS • HEALTHCARE
-            </p>
-
-            <h3>
-              OncoXAI
-            </h3>
-
-            <p>
-              Does an early change in tumour diameter improve the prediction
-              of recurrence-free survival in breast cancer? I compared
-              penalised Cox models on public I-SPY 1 trial data using
-              repeated cross-validation. Adding the early change gave no
-              consistent improvement over clinical features and baseline MRI
-              size.
-            </p>
-
-            <div class="project-results">
-
-              <div>
-                <strong>154</strong>
-                <span>Patients compared</span>
-              </div>
-
-              <div>
-                <strong>5 × 5</strong>
-                <span>Repeated cross-validation</span>
-              </div>
-
-              <div>
-                <strong>0.623</strong>
-                <span>Best mean C-index (day 42)</span>
-              </div>
-
-            </div>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>lifelines</span>
-              <span>scikit-learn</span>
-              <span>Cox models</span>
-              <span>Kaplan–Meier</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/OncoXAI"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- MEDLEAFLET RAG -->
-          <article
-            class="project-card featured-project reveal"
-            data-category="ai healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="featured-label">Featured</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/medleaflet_RAG"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="MedLeaflet RAG on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              RAG • PROTOTYPE
-            </p>
-
-            <h3>
-              MedLeaflet RAG
-            </h3>
-
-            <p>
-              A prototype that searches a medicine leaflet and checks the
-              quotes a local language model selects. Each quote must appear
-              word for word in the cited passage, or the whole answer is
-              rejected. It currently covers one medicine, and search and
-              answering still run as separate steps.
-            </p>
-
-            <div class="project-results">
-
-              <div>
-                <strong>Local</strong>
-                <span>LLM through Ollama</span>
-              </div>
-
-              <div>
-                <strong>Quote check</strong>
-                <span>Rejects altered text</span>
-              </div>
-
-              <div>
-                <strong>Page refs</strong>
-                <span>For each passage</span>
-              </div>
-
-            </div>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>RAG</span>
-              <span>Sentence Transformers</span>
-              <span>Ollama</span>
-              <span>PyMuPDF</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/medleaflet_RAG"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- MEDICAL IMAGE CAPTIONING -->
-          <article
-            class="project-card featured-project reveal"
-            data-category="ai healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="featured-label">Featured</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/medical-image-captioning"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Medical Image Captioning on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              GENERATIVE AI • HEALTHCARE
-            </p>
-
-            <h3>
-              Medical Image Captioning
-            </h3>
-
-            <p>
-              Training code for models that describe colonoscopy images in
-              one sentence. I used an OpenAI model to turn
-              question-and-answer pairs from Kvasir-VQA-x1 into training
-              captions, then set up LoRA fine-tuning for InstructBLIP and
-              MedGemma. A separate script matches video frames to captions
-              with MedCLIP.
-            </p>
-
-            <div class="project-tech">
-              <span>PyTorch</span>
-              <span>Hugging Face</span>
-              <span>LoRA / PEFT</span>
-              <span>InstructBLIP</span>
-              <span>MedGemma</span>
-              <span>MedCLIP</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/medical-image-captioning"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- E-COMMERCE -->
-          <article
-            class="project-card featured-project reveal"
-            data-category="analytics"
-          >
-
-            <div class="project-top">
-
-              <span class="featured-label">Featured</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/e-commerce-performance-analysis-SQL"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="E-Commerce Performance Analysis SQL on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              DATA ANALYTICS
-            </p>
-
-            <h3>
-              E-Commerce Performance Analysis SQL
-            </h3>
-
-            <p>
-              A PostgreSQL analysis of the Olist e-commerce dataset, from
-              loading and checking the raw files to sales, repeat purchasing
-              and delivery times. Repeat customers were 3.00% of customers
-              and brought in 5.51% of merchandise sales.
-            </p>
-
-            <div class="project-results">
-
-              <div>
-                <strong>99,441</strong>
-                <span>Orders</span>
-              </div>
-
-              <div>
-                <strong>5.51%</strong>
-                <span>Sales from repeat customers</span>
-              </div>
-
-              <div>
-                <strong>6.77%</strong>
-                <span>Late deliveries</span>
-              </div>
-
-            </div>
-
-            <div class="project-tech">
-              <span>PostgreSQL</span>
-              <span>SQL</span>
-              <span>Python</span>
-              <span>GitHub Actions</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/e-commerce-performance-analysis-SQL"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- SCALABLE ML -->
-          <article
-            class="project-card reveal"
-            data-category="ml mlops"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">05</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/scalable_ML_pipeline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Scalable ML Pipeline on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              MACHINE LEARNING • MLOPS
-            </p>
-
-            <h3>
-              Scalable ML Pipeline
-            </h3>
-
-            <p>
-              Three versions of a radiomics modelling workflow: a Snakemake
-              pipeline that trains eight models as parallel jobs, a Dask
-              pipeline benchmarked against pandas, and a config-driven
-              training script with a model card. On this small dataset,
-              pandas trained faster than Dask.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Snakemake</span>
-              <span>Dask</span>
-              <span>XGBoost</span>
-              <span>scikit-learn</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/scalable_ML_pipeline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- PET-CT SURVIVAL -->
-          <article
-            class="project-card reveal"
-            data-category="ml healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">06</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/PET-CT-survival-analysis"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="PET-CT Survival Analysis on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              MEDICAL IMAGING • TEAM PROJECT
-            </p>
-
-            <h3>
-              PET-CT Survival Analysis
-            </h3>
-
-            <p>
-              A three-person project with UMCG data on lymphoma patients
-              treated with CAR T-cell therapy. I built the SVM and random
-              forest models that test whether changes between two PET/CT
-              scans add to clinical data. With 30 patients and a test set of
-              six, the results are exploratory and show no reliable
-              advantage.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>scikit-learn</span>
-              <span>Radiomics</span>
-              <span>SVM</span>
-              <span>Random Forest</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/PET-CT-survival-analysis"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- LIVER DISEASE -->
-          <article
-            class="project-card reveal"
-            data-category="analytics ml healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">07</span>
-
-              <div class="project-links">
-                <a
-                  href="https://aliakhlaghiii.github.io/liver-disease-analysis/indian_liver_disease.html"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Liver Disease Analysis: published report"
-                >
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/aliakhlaghiii/liver-disease-analysis"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Liver Disease Analysis on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              HEALTHCARE ANALYTICS
-            </p>
-
-            <h3>
-              Liver Disease Analysis
-            </h3>
-
-            <p>
-              Statistical analysis of 583 patient records in R, with a Shiny
-              dashboard for exploring biomarkers. Seven of eight biomarkers
-              differed between the disease and control groups. The logistic
-              regression model reached an AUC of 0.764, but its 71.3%
-              accuracy only matched the majority-class baseline.
-            </p>
-
-            <div class="project-tech">
-              <span>R</span>
-              <span>Shiny</span>
-              <span>ggplot2</span>
-              <span>Hypothesis Testing</span>
-              <span>Logistic Regression</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://aliakhlaghiii.github.io/liver-disease-analysis/indian_liver_disease.html"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Read the Report
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- PUMP SENSOR -->
-          <article
-            class="project-card reveal"
-            data-category="ml"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">08</span>
-
-              <div class="project-links">
-                <a
-                  href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Industrial Anomaly Detection: live demo"
-                >
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/aliakhlaghiii/industrial-anomaly-detection"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Industrial Anomaly Detection on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              ANOMALY DETECTION • DEPLOYED APP
-            </p>
-
-            <h3>
-              Industrial Anomaly Detection
-            </h3>
-
-            <p>
-              Five unsupervised detectors tested on five months of pump
-              sensor data with seven breakdowns. None predicted the 24 hours
-              before a breakdown well (best AUC 0.54, PCA 0.50). The web app
-              therefore serves as an inspection tool: it flags unusual
-              15-minute windows and shows the sensor readings behind them.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>scikit-learn</span>
-              <span>PCA</span>
-              <span>Isolation Forest</span>
-              <span>Streamlit</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Try Live Demo
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- TIME SERIES -->
-          <article
-            class="project-card reveal"
-            data-category="analytics healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">09</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/time-series-preprocessing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Time Series Preprocessing on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              BIOMEDICAL SIGNALS
-            </p>
-
-            <h3>
-              Time Series Preprocessing
-            </h3>
-
-            <p>
-              Cleaning ECG and pulse (PLETH) signals recorded at 500 Hz. I
-              removed 10% of the values to simulate missing data, then
-              rebuilt the signals with PCHIP interpolation, outlier removal
-              and median filtering. A Dash app shows the original and
-              processed signals side by side.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>SciPy</span>
-              <span>VitalDB</span>
-              <span>Plotly</span>
-              <span>Dash</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/time-series-preprocessing"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- TABULAR RISK MODELING -->
-          <article
-            class="project-card reveal"
-            data-category="analytics healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">10</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/tabular-risk-modeling"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Tabular Risk Modeling on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              HEALTHCARE • STATISTICS
-            </p>
-
-            <h3>
-              Tabular Risk Modeling
-            </h3>
-
-            <p>
-              How blood pressure, smoking, BMI and age relate to diabetes
-              and stroke in two public health datasets, using logistic
-              regression, chi-square tests and interactive charts. High
-              blood pressure was the strongest predictor of diabetes in the
-              model.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>statsmodels</span>
-              <span>SciPy</span>
-              <span>Bokeh</span>
-              <span>Dash</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/tabular-risk-modeling"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- EXPRESSION PATTERN ANALYSIS -->
-          <article
-            class="project-card reveal"
-            data-category="healthcare analytics"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">11</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/expression-pattern-analysis"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Expression Pattern Analysis on GitHub"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              BIOINFORMATICS
-            </p>
-
-            <h3>
-              Expression Pattern Analysis
-            </h3>
-
-            <p>
-              A command-line tool that compares gene expression between
-              liver cancer and normal samples in a public microarray dataset
-              (GSE14520, 357 samples). For each gene it reports summary
-              statistics, the difference between the groups and the samples
-              above a chosen threshold.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Command Line</span>
-              <span>Microarray Data</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/expression-pattern-analysis"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-        </div>
-
-
-        <div class="github-more reveal">
-
-          <p>
-            Want to see the code behind the work?
-          </p>
-
-          <a
-            href="https://github.com/aliakhlaghiii"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-secondary"
-          >
-            <i class="fa-brands fa-github"></i>
-            View All Repositories
-          </a>
-
-        </div>
-
+    <section class="background" id="education">
+      <h2>Background</h2>
+      <div class="columns">
+        <p><b>M.Sc. Data Science for Life Sciences.</b> Advanced training at the intersection of data science, machine learning, statistics and life-sciences applications.</p>
+        <p><b>Current development: OncoXAI.</b> Predicting recurrence-free survival from clinical data and repeated MRI measurements. The first notebook compares Cox models. Prototype-based learning and counterfactual explanations are the next steps.</p>
       </div>
-
     </section>
 
-
-    <!-- EDUCATION -->
-    <section
-      class="section alternate-section"
-      id="education"
-    >
-
-      <div class="container">
-
-        <div class="section-heading reveal">
-
-          <p class="section-label">
-            04 — BACKGROUND
-          </p>
-
-          <h2>
-            Education &
-            <span>focus.</span>
-          </h2>
-
-        </div>
-
-
-        <div class="timeline">
-
-          <div class="timeline-item reveal">
-
-            <div class="timeline-marker"></div>
-
-            <div class="timeline-content">
-
-              <span class="timeline-type">
-                Master's Degree
-              </span>
-
-              <h3>
-                M.Sc. Data Science for Life Sciences
-              </h3>
-
-              <p>
-                Advanced training at the intersection of data science,
-                machine learning, statistics and life-sciences applications.
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <div class="timeline-item reveal">
-
-            <div class="timeline-marker"></div>
-
-            <div class="timeline-content">
-
-              <span class="timeline-type">
-                Current Development
-              </span>
-
-              <h3>
-                OncoXAI: Explainable Risk Prediction in Breast Cancer
-              </h3>
-
-              <p>
-                Predicting recurrence-free survival from clinical data and
-                repeated MRI measurements. The first notebook compares Cox
-                models. Prototype-based learning and counterfactual
-                explanations are the next steps.
-              </p>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>I'm interested in opportunities across data science, machine learning, AI development and data analytics.</p>
+      <p><a href="mailto:akhlaghiliam@gmail.com">akhlaghiliam@gmail.com</a><br><a href="https://www.linkedin.com/in/akhlaghiali">linkedin.com/in/akhlaghiali</a><br><a href="https://github.com/aliakhlaghiii">github.com/aliakhlaghiii</a></p>
     </section>
-
-
-    <!-- CONTACT -->
-    <section
-      class="section contact-section"
-      id="contact"
-    >
-
-      <div class="container contact-container reveal">
-
-        <p class="section-label">
-          05 — CONTACT
-        </p>
-
-        <h2>
-          Let's build something
-          <span>meaningful.</span>
-        </h2>
-
-        <p>
-          I'm interested in opportunities across Data Science,
-          Machine Learning, AI Development and Data Analytics.
-        </p>
-
-        <div class="contact-buttons">
-
-          <a
-            href="mailto:akhlaghiliam@gmail.com"
-            class="btn btn-primary"
-          >
-            <i class="fa-solid fa-envelope"></i>
-            Get in Touch
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/akhlaghiali"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-secondary"
-          >
-            <i class="fa-brands fa-linkedin"></i>
-            LinkedIn
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
   </main>
 
-
-  <!-- FOOTER -->
-  <footer>
-
-    <div class="container footer-content">
-
-      <div>
-
-        <strong>
-          Liam (Ali) Akhlaghi
-        </strong>
-
-        <p>
-          Data Scientist • ML Engineer • AI Developer
-        </p>
-
-      </div>
-
-
-      <div class="footer-links">
-
-        <a
-          href="https://github.com/aliakhlaghiii"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub"
-        >
-          <i class="fa-brands fa-github"></i>
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/akhlaghiali"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-        >
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-
-        <a
-          href="mailto:akhlaghiliam@gmail.com"
-          aria-label="Email"
-        >
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <div class="container footer-bottom">
-
-      <p>
-        © <span id="currentYear"></span>
-        Liam (Ali) Akhlaghi.
-        Built with HTML, CSS & JavaScript.
-      </p>
-
-    </div>
-
-  </footer>
-
-
-  <script src="script.js"></script>
-
+  <footer>© 2026 Liam (Ali) Akhlaghi</footer>
 </body>
 </html>
