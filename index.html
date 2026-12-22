@@ -115,9 +115,9 @@
           </h2>
 
           <p class="hero-description">
-            I build data-driven solutions across machine learning,
-            analytics, AI and life sciences from raw data and scalable
-            pipelines to predictive models and actionable insights.
+            I work on machine learning and AI for healthcare and industry,
+            including survival models, vision-language models, document
+            search with language models, and SQL analytics.
           </p>
 
           <div class="hero-buttons">
@@ -219,7 +219,7 @@
                 ["ML", "AI", "Analytics", "MLOps"],<br>
 
                 &nbsp;&nbsp;<span>"languages"</span>:
-                ["Python", "SQL"]<br>
+                ["Python", "SQL", "R"]<br>
                 }
               </div>
 
@@ -268,7 +268,7 @@
             </p>
 
             <p>
-              My work spans machine learning, generative AI, retrieval-augmented generation (RAG), explainable AI, statistical modelling and data engineering, with applications across industrial and healthcare domains.
+              My work spans machine learning, generative AI, retrieval-augmented generation (RAG), survival analysis, statistical modelling and data engineering, with applications across industrial and healthcare domains.
             </p>
 
             <p>
@@ -303,7 +303,7 @@
 
               <div>
                 <span>Core stack</span>
-                <strong>Python • SQL • ML</strong>
+                <strong>Python • SQL • R • ML</strong>
               </div>
             </div>
 
@@ -355,6 +355,7 @@
             <div class="skill-tags">
               <span>Python</span>
               <span>SQL</span>
+              <span>R</span>
               <span>PostgreSQL</span>
               <span>PySpark</span>
               <span>Pandas</span>
@@ -374,6 +375,9 @@
 
             <div class="skill-tags">
               <span>Scikit-learn</span>
+              <span>PyTorch</span>
+              <span>TensorFlow / Keras</span>
+              <span>XGBoost</span>
               <span>Classification</span>
               <span>Random Forest</span>
               <span>SVM</span>
@@ -401,6 +405,8 @@
               <span>PEFT</span>
               <span>Prompt Engineering</span>
               <span>RAG</span>
+              <span>Sentence Transformers</span>
+              <span>Ollama</span>
             </div>
 
           </div>
@@ -439,6 +445,8 @@
               <span>Power BI</span>
               <span>Plotly</span>
               <span>Dash</span>
+              <span>Streamlit</span>
+              <span>R Shiny</span>
               <span>Data Visualization</span>
               <span>Statistical Analysis</span>
               <span>Predictive Analytics</span>
@@ -487,8 +495,8 @@
           </h2>
 
           <p class="section-description">
-            Projects spanning analytics, machine learning,
-            generative AI, healthcare and scalable data workflows.
+            What I built, what I found and where the limits are.
+            Each project links to its code on GitHub.
           </p>
 
         </div>
@@ -525,10 +533,10 @@
 
         <div class="projects-grid">
 
-          <!-- PUMP SENSOR -->
+          <!-- ONCOXAI -->
           <article
             class="project-card featured-project reveal"
-            data-category="ml"
+            data-category="ml healthcare"
           >
 
             <div class="project-top">
@@ -537,18 +545,10 @@
 
               <div class="project-links">
                 <a
-                  href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
+                  href="https://github.com/aliakhlaghiii/OncoXAI"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Live demo"
-                >
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/aliakhlaghiii/industrial-anomaly-detection"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
+                  aria-label="OncoXAI on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -557,56 +557,197 @@
             </div>
 
             <p class="project-type">
-              MACHINE LEARNING • DEPLOYED APP
+              SURVIVAL ANALYSIS • HEALTHCARE
             </p>
 
             <h3>
-              Industrial Anomaly Detection
+              OncoXAI
             </h3>
 
             <p>
-              When a pump has 50 sensors, where do you start looking?
-              Unsupervised anomaly detection on industrial pump data, turned
-              into Pump Signal Monitor: a deployed web app where a PCA model
-              flags unusual 15-minute windows across all sensors, and
-              sensor-level checks show which readings crossed their limits,
-              when and by how much.
+              Does an early change in tumour diameter improve the prediction
+              of recurrence-free survival in breast cancer? I compared
+              penalised Cox models on public I-SPY 1 trial data using
+              repeated cross-validation. Adding the early change gave no
+              consistent improvement over clinical features and baseline MRI
+              size.
             </p>
 
             <div class="project-results">
 
               <div>
-                <strong>50</strong>
-                <span>Sensor streams</span>
+                <strong>154</strong>
+                <span>Patients compared</span>
               </div>
 
               <div>
-                <strong>15 min</strong>
-                <span>Review windows</span>
+                <strong>5 × 5</strong>
+                <span>Repeated cross-validation</span>
               </div>
 
               <div>
-                <strong>Live</strong>
-                <span>Streamlit demo</span>
+                <strong>0.623</strong>
+                <span>Best mean C-index (day 42)</span>
               </div>
 
             </div>
 
             <div class="project-tech">
               <span>Python</span>
+              <span>lifelines</span>
               <span>scikit-learn</span>
-              <span>PCA</span>
-              <span>Isolation Forest</span>
-              <span>Streamlit</span>
+              <span>Cox models</span>
+              <span>Kaplan–Meier</span>
             </div>
 
             <a
               class="project-cta"
-              href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
+              href="https://github.com/aliakhlaghiii/OncoXAI"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Try Live Demo
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+          </article>
+
+
+          <!-- MEDLEAFLET RAG -->
+          <article
+            class="project-card featured-project reveal"
+            data-category="ai healthcare"
+          >
+
+            <div class="project-top">
+
+              <span class="featured-label">Featured</span>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/aliakhlaghiii/medleaflet_RAG"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="MedLeaflet RAG on GitHub"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+            <p class="project-type">
+              RAG • PROTOTYPE
+            </p>
+
+            <h3>
+              MedLeaflet RAG
+            </h3>
+
+            <p>
+              A prototype that searches a medicine leaflet and checks the
+              quotes a local language model selects. Each quote must appear
+              word for word in the cited passage, or the whole answer is
+              rejected. It currently covers one medicine, and search and
+              answering still run as separate steps.
+            </p>
+
+            <div class="project-results">
+
+              <div>
+                <strong>Local</strong>
+                <span>LLM through Ollama</span>
+              </div>
+
+              <div>
+                <strong>Quote check</strong>
+                <span>Rejects altered text</span>
+              </div>
+
+              <div>
+                <strong>Page refs</strong>
+                <span>For each passage</span>
+              </div>
+
+            </div>
+
+            <div class="project-tech">
+              <span>Python</span>
+              <span>RAG</span>
+              <span>Sentence Transformers</span>
+              <span>Ollama</span>
+              <span>PyMuPDF</span>
+            </div>
+
+            <a
+              class="project-cta"
+              href="https://github.com/aliakhlaghiii/medleaflet_RAG"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+          </article>
+
+
+          <!-- MEDICAL IMAGE CAPTIONING -->
+          <article
+            class="project-card featured-project reveal"
+            data-category="ai healthcare"
+          >
+
+            <div class="project-top">
+
+              <span class="featured-label">Featured</span>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/aliakhlaghiii/medical-image-captioning"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Medical Image Captioning on GitHub"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+            <p class="project-type">
+              GENERATIVE AI • HEALTHCARE
+            </p>
+
+            <h3>
+              Medical Image Captioning
+            </h3>
+
+            <p>
+              Training code for models that describe colonoscopy images in
+              one sentence. I used an OpenAI model to turn
+              question-and-answer pairs from Kvasir-VQA-x1 into training
+              captions, then set up LoRA fine-tuning for InstructBLIP and
+              MedGemma. A separate script matches video frames to captions
+              with MedCLIP.
+            </p>
+
+            <div class="project-tech">
+              <span>PyTorch</span>
+              <span>Hugging Face</span>
+              <span>LoRA / PEFT</span>
+              <span>InstructBLIP</span>
+              <span>MedGemma</span>
+              <span>MedCLIP</span>
+            </div>
+
+            <a
+              class="project-cta"
+              href="https://github.com/aliakhlaghiii/medical-image-captioning"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
               <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
 
@@ -628,7 +769,7 @@
                   href="https://github.com/aliakhlaghiii/e-commerce-performance-analysis-SQL"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="GitHub"
+                  aria-label="E-Commerce Performance Analysis SQL on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -645,11 +786,11 @@
             </h3>
 
             <p>
-              PostgreSQL analytics workflow for 99,441 e-commerce orders,
-              combining structured SQL analysis, Python data loading and
-              automated quality checks.
+              A PostgreSQL analysis of the Olist e-commerce dataset, from
+              loading and checking the raw files to sales, repeat purchasing
+              and delivery times. Repeat customers were 3.00% of customers
+              and brought in 5.51% of merchandise sales.
             </p>
-
 
             <div class="project-results">
 
@@ -660,7 +801,7 @@
 
               <div>
                 <strong>5.51%</strong>
-                <span>Repeat-customer sales</span>
+                <span>Sales from repeat customers</span>
               </div>
 
               <div>
@@ -670,14 +811,12 @@
 
             </div>
 
-
             <div class="project-tech">
               <span>PostgreSQL</span>
               <span>SQL</span>
               <span>Python</span>
               <span>GitHub Actions</span>
             </div>
-
 
             <a
               class="project-cta"
@@ -692,79 +831,22 @@
           </article>
 
 
-          <!-- VISION-LANGUAGE CAPTIONING -->
-          <article
-            class="project-card featured-project reveal"
-            data-category="ai healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="featured-label">Featured</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/medical-image-captioning"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              GENERATIVE AI • HEALTHCARE
-            </p>
-
-            <h3>
-              Medical Image Captioning
-            </h3>
-
-            <p>
-              Medical vision-language project exploring automated
-              caption generation for colonoscopy imagery using modern
-              multimodal and parameter-efficient fine-tuning techniques.
-            </p>
-
-            <div class="project-tech">
-              <span>LLM</span>
-              <span>VLM</span>
-              <span>LoRA</span>
-              <span>PEFT</span>
-              <span>Hugging Face</span>
-              <span>Medical AI</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/medical-image-captioning"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
           <!-- SCALABLE ML -->
           <article
-            class="project-card featured-project reveal"
+            class="project-card reveal"
             data-category="ml mlops"
           >
 
             <div class="project-top">
 
-              <span class="featured-label">Featured</span>
+              <span class="project-number">05</span>
 
               <div class="project-links">
                 <a
                   href="https://github.com/aliakhlaghiii/scalable_ML_pipeline"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Scalable ML Pipeline on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -781,10 +863,11 @@
             </h3>
 
             <p>
-              Reproducible machine-learning workflows: a Snakemake pipeline
-              that trains models as parallel jobs, a Dask pipeline benchmarked
-              against pandas, and a config-driven training pipeline with a
-              model card.
+              Three versions of a radiomics modelling workflow: a Snakemake
+              pipeline that trains eight models as parallel jobs, a Dask
+              pipeline benchmarked against pandas, and a config-driven
+              training script with a model card. On this small dataset,
+              pandas trained faster than Dask.
             </p>
 
             <div class="project-tech">
@@ -808,21 +891,22 @@
           </article>
 
 
-          <!-- TIME SERIES -->
+          <!-- PET-CT SURVIVAL -->
           <article
             class="project-card reveal"
-            data-category="analytics ml"
+            data-category="ml healthcare"
           >
 
             <div class="project-top">
 
-              <span class="project-number">05</span>
+              <span class="project-number">06</span>
 
               <div class="project-links">
                 <a
-                  href="https://github.com/aliakhlaghiii/time-series-preprocessing"
+                  href="https://github.com/aliakhlaghiii/PET-CT-survival-analysis"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="PET-CT Survival Analysis on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -831,7 +915,204 @@
             </div>
 
             <p class="project-type">
-              TIME SERIES
+              MEDICAL IMAGING • TEAM PROJECT
+            </p>
+
+            <h3>
+              PET-CT Survival Analysis
+            </h3>
+
+            <p>
+              A three-person project with UMCG data on lymphoma patients
+              treated with CAR T-cell therapy. I built the SVM and random
+              forest models that test whether changes between two PET/CT
+              scans add to clinical data. With 30 patients and a test set of
+              six, the results are exploratory and show no reliable
+              advantage.
+            </p>
+
+            <div class="project-tech">
+              <span>Python</span>
+              <span>scikit-learn</span>
+              <span>Radiomics</span>
+              <span>SVM</span>
+              <span>Random Forest</span>
+            </div>
+
+            <a
+              class="project-cta"
+              href="https://github.com/aliakhlaghiii/PET-CT-survival-analysis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+          </article>
+
+
+          <!-- LIVER DISEASE -->
+          <article
+            class="project-card reveal"
+            data-category="analytics ml healthcare"
+          >
+
+            <div class="project-top">
+
+              <span class="project-number">07</span>
+
+              <div class="project-links">
+                <a
+                  href="https://aliakhlaghiii.github.io/liver-disease-analysis/indian_liver_disease.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Liver Disease Analysis: published report"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a
+                  href="https://github.com/aliakhlaghiii/liver-disease-analysis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Liver Disease Analysis on GitHub"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+            <p class="project-type">
+              HEALTHCARE ANALYTICS
+            </p>
+
+            <h3>
+              Liver Disease Analysis
+            </h3>
+
+            <p>
+              Statistical analysis of 583 patient records in R, with a Shiny
+              dashboard for exploring biomarkers. Seven of eight biomarkers
+              differed between the disease and control groups. The logistic
+              regression model reached an AUC of 0.764, but its 71.3%
+              accuracy only matched the majority-class baseline.
+            </p>
+
+            <div class="project-tech">
+              <span>R</span>
+              <span>Shiny</span>
+              <span>ggplot2</span>
+              <span>Hypothesis Testing</span>
+              <span>Logistic Regression</span>
+            </div>
+
+            <a
+              class="project-cta"
+              href="https://aliakhlaghiii.github.io/liver-disease-analysis/indian_liver_disease.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the Report
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+          </article>
+
+
+          <!-- PUMP SENSOR -->
+          <article
+            class="project-card reveal"
+            data-category="ml"
+          >
+
+            <div class="project-top">
+
+              <span class="project-number">08</span>
+
+              <div class="project-links">
+                <a
+                  href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Industrial Anomaly Detection: live demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <a
+                  href="https://github.com/aliakhlaghiii/industrial-anomaly-detection"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Industrial Anomaly Detection on GitHub"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+            <p class="project-type">
+              ANOMALY DETECTION • DEPLOYED APP
+            </p>
+
+            <h3>
+              Industrial Anomaly Detection
+            </h3>
+
+            <p>
+              Five unsupervised detectors tested on five months of pump
+              sensor data with seven breakdowns. None predicted the 24 hours
+              before a breakdown well (best AUC 0.54, PCA 0.50). The web app
+              therefore serves as an inspection tool: it flags unusual
+              15-minute windows and shows the sensor readings behind them.
+            </p>
+
+            <div class="project-tech">
+              <span>Python</span>
+              <span>scikit-learn</span>
+              <span>PCA</span>
+              <span>Isolation Forest</span>
+              <span>Streamlit</span>
+            </div>
+
+            <a
+              class="project-cta"
+              href="https://pumpsensorsanomalydetection-4fylfzdnpnwklw5j3ccmto.streamlit.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Try Live Demo
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+          </article>
+
+
+          <!-- TIME SERIES -->
+          <article
+            class="project-card reveal"
+            data-category="analytics healthcare"
+          >
+
+            <div class="project-top">
+
+              <span class="project-number">09</span>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/aliakhlaghiii/time-series-preprocessing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Time Series Preprocessing on GitHub"
+                >
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+            <p class="project-type">
+              BIOMEDICAL SIGNALS
             </p>
 
             <h3>
@@ -839,16 +1120,19 @@
             </h3>
 
             <p>
-              Data-science project exploring temporal data,
-              time-dependent patterns and analytical methods for
-              understanding sequential observations.
+              Cleaning ECG and pulse (PLETH) signals recorded at 500 Hz. I
+              removed 10% of the values to simulate missing data, then
+              rebuilt the signals with PCHIP interpolation, outlier removal
+              and median filtering. A Dash app shows the original and
+              processed signals side by side.
             </p>
 
             <div class="project-tech">
               <span>Python</span>
-              <span>Time Series</span>
-              <span>Data Analysis</span>
-              <span>Visualization</span>
+              <span>SciPy</span>
+              <span>VitalDB</span>
+              <span>Plotly</span>
+              <span>Dash</span>
             </div>
 
             <a
@@ -867,18 +1151,19 @@
           <!-- TABULAR RISK MODELING -->
           <article
             class="project-card reveal"
-            data-category="ml healthcare"
+            data-category="analytics healthcare"
           >
 
             <div class="project-top">
 
-              <span class="project-number">06</span>
+              <span class="project-number">10</span>
 
               <div class="project-links">
                 <a
                   href="https://github.com/aliakhlaghiii/tabular-risk-modeling"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Tabular Risk Modeling on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -887,7 +1172,7 @@
             </div>
 
             <p class="project-type">
-              HEALTHCARE • MACHINE LEARNING
+              HEALTHCARE • STATISTICS
             </p>
 
             <h3>
@@ -895,77 +1180,24 @@
             </h3>
 
             <p>
-              Healthcare data-science project applying statistical and
-              machine-learning techniques to investigate clinical
-              risk-related patterns.
+              How blood pressure, smoking, BMI and age relate to diabetes
+              and stroke in two public health datasets, using logistic
+              regression, chi-square tests and interactive charts. High
+              blood pressure was the strongest predictor of diabetes in the
+              model.
             </p>
 
             <div class="project-tech">
               <span>Python</span>
-              <span>Healthcare</span>
-              <span>Machine Learning</span>
-              <span>Statistics</span>
+              <span>statsmodels</span>
+              <span>SciPy</span>
+              <span>Bokeh</span>
+              <span>Dash</span>
             </div>
 
             <a
               class="project-cta"
               href="https://github.com/aliakhlaghiii/tabular-risk-modeling"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-          </article>
-
-
-          <!-- TABULAR CLASSIFICATION -->
-          <article
-            class="project-card reveal"
-            data-category="ml healthcare"
-          >
-
-            <div class="project-top">
-
-              <span class="project-number">07</span>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/aliakhlaghiii/liver-disease-analysis"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-
-            </div>
-
-            <p class="project-type">
-              HEALTHCARE ANALYTICS
-            </p>
-
-            <h3>
-              Liver Disease Analysis
-            </h3>
-
-            <p>
-              Healthcare analytics project investigating liver-disease
-              data using data preparation, statistical analysis and
-              predictive modelling.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Healthcare</span>
-              <span>Statistics</span>
-              <span>Machine Learning</span>
-            </div>
-
-            <a
-              class="project-cta"
-              href="https://github.com/aliakhlaghiii/liver-disease-analysis"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -984,13 +1216,14 @@
 
             <div class="project-top">
 
-              <span class="project-number">08</span>
+              <span class="project-number">11</span>
 
               <div class="project-links">
                 <a
                   href="https://github.com/aliakhlaghiii/expression-pattern-analysis"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Expression Pattern Analysis on GitHub"
                 >
                   <i class="fa-brands fa-github"></i>
                 </a>
@@ -1007,14 +1240,17 @@
             </h3>
 
             <p>
-              Bioinformatics project exploring gene-expression data
-              through computational analysis and data-science methods.
+              A command-line tool that compares gene expression between
+              liver cancer and normal samples in a public microarray dataset
+              (GSE14520, 357 samples). For each gene it reports summary
+              statistics, the difference between the groups and the samples
+              above a chosen threshold.
             </p>
 
             <div class="project-tech">
-              <span>Bioinformatics</span>
-              <span>Data Analysis</span>
-              <span>Life Sciences</span>
+              <span>Python</span>
+              <span>Command Line</span>
+              <span>Microarray Data</span>
             </div>
 
             <a
